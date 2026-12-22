@@ -1,0 +1,40 @@
+{
+  "item": {
+    "id": "com.xiaocai.band10.essay",
+    "restype": "quick_app",
+    "name": "作文助手",
+    "description": "本地生成作文，武汉题库，支持议论文、记叙文，语文作文、英语作文生成",
+    "preview": [
+      "media/1000004050.png",
+      "media/1000004043.jpg",
+      "media/1000004044.png"
+    ],
+    "icon": "media/1000010987.webp",
+    "cover": "media/1000010992.jpg",
+    "author": [
+      {
+        "name": "spac",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "0.6.4",
+      "file_name": "downloads/小米手环10-作文助手-v0.6.4.rpk",
+      "versionCode": 22
+    },
+    "xmb10": {
+      "version": "0.6.4",
+      "file_name": "downloads/小米手环10-作文助手-v0.6.4.rpk",
+      "versionCode": 22
+    },
+    "xmb10p": {
+      "version": "0.6.4",
+      "file_name": "downloads/小米手环10-作文助手-v0.6.4.rpk",
+      "versionCode": 22
+    }
+  },
+  "ext": {}
+}
